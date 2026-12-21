@@ -316,13 +316,6 @@ so101-manipulation-lab/
 
 ---
 
-## Troubleshooting & Known Findings
-
-- **Skipped tests:** 28 tests in `tests/test_environments.py` are explicitly skipped because they reference removed legacy reward/curriculum modules or the superseded `SO101PickPlaceEnv`.
-- **Legacy paths in stored JSONs:** Historical evaluation JSONs under `reports/` still record the original machine's `D:\Robotic Arm Pick and Place\...` path string; they were intentionally left unmodified to preserve original run records.
-- **No `LICENSE` file:** No license file is included in this workspace, so no license badge is displayed.
-
-See [documentation/troubleshooting.md](documentation/troubleshooting.md) for Windows cache handling and full technical notes.
 
 ---
 
@@ -332,7 +325,7 @@ See [documentation/troubleshooting.md](documentation/troubleshooting.md) for Win
 - **Assignment:** SO-101 Arm Manipulation — Muks Robotics
 - **GitHub:** [Droid-DevX](https://github.com/Droid-DevX)
 - **Portfolio:** [https://droid-devx-portfolio.vercel.app/](https://droid-devx-portfolio.vercel.app/)
-- **Repository:** [https://github.com/Droid-DevX/so101-manipulation-lab](https://github.com/Droid-DevX/so101-manipulation-lab) *(verify repository exists before submission)*
+
 
 **External References:**
 - [SO-ARM100 / SO-101 Hardware Repository](https://github.com/TheRobotStudio/SO-ARM100)
